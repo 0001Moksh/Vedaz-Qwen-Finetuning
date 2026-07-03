@@ -7,19 +7,33 @@ This project demonstrates the fine-tuning of a large language model (LLM), Qwen2
 ## Objective
 The primary objective of this project is to create an AI-powered Vedic astrologer that can engage in natural Hindi conversations, offer compassionate advice, avoid deterministic predictions, and provide practical guidance based on astrological principles. This project also showcases the end-to-end process from data preparation and model fine-tuning to deployment considerations.
 
-## Folder Structure
+## Project Structure
+
 ```
 Vedaz/
+│── README.md
+│── requirements.txt
+│
+├── assets/
+│   ├── conv_ss1.png
+│   └── conv_ss2.png
+│
 ├── dataset/
-├── model/
-├── notebooks/
-│   └── qwen_finetune.ipynb
-├── outputs/
-│   └── README.md
+│   ├── Chat Data for assessment of applicants.json
+│   └── a_clean.json
+│
 ├── docs/
 │   ├── hosting_qwen_vllm.md
 │   └── training_conversations.md
-└── README.md
+│
+├── model/
+│   └── README.md
+│
+├── notebook/
+│   └── qwen_finetune.ipynb
+│
+└── outputs/
+    └── README.md
 ```
 
 ## Technologies Used
